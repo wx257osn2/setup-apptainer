@@ -4,7 +4,7 @@
 
 ```yaml
 runs:
-  - uses: wx257osn2/setup-apptainer@v1.6.0   # specify apptainer version
+  - uses: wx257osn2/setup-apptainer@v1.6.1   # specify apptainer version
   - run: apptainer --version
 ```
 
